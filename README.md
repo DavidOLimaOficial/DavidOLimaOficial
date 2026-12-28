@@ -1,28 +1,12 @@
-<p align="left">
-<font size="6"><strong>👨‍💻 David Lima</strong></font>
-</p>
+<p align="center"><img src="assets/capas/portfolio.png" alt="David Lima, Product Management and AI Portfolio" width="100%"></p>
 
-<h3 align="left">
-Project Manager | Product Builder | Dados & Inteligência Artificial
-</h3>
+<p align="center"><strong>Português</strong> · <a href="README.en.md">English</a></p>
 
-<p align="left">
-Profissional de tecnologia com sólida experiência em gestão de projetos, produtos digitais, transformação digital e liderança de equipes multidisciplinares.
-</p>
+# David Lima
 
-<p align="left">
-Atuo conectando estratégia, tecnologia, processos e pessoas para transformar desafios complexos em soluções executáveis. Atualmente, direciono minha evolução profissional para Dados e Inteligência Artificial, com foco em IA Generativa, LLMs, RAG, agentes de IA, automação e desenvolvimento de produtos inteligentes.
-</p>
+**Product Management · AI Product Builder**
 
-<p align="left">
-🚀 Transformando estratégia em execução, dados em inteligência e ideias em produtos.
-</p>
-
-<br clear="both"/>
-
----
-
-### 🌐 Conecte-se comigo
+Transformo necessidades de negócio em produtos digitais. Defino o problema, o escopo e as regras, decido prioridades e valido o que é entregue. Uso inteligência artificial em duas frentes: **dentro dos produtos**, quando ela resolve algo de verdade, e **no processo de construção**, para ir da ideia ao protótipo com mais velocidade.
 
 <p align="left">
 <a href="https://www.linkedin.com/in/davidoliveiralima/" target="_blank">
@@ -42,38 +26,106 @@ Atuo conectando estratégia, tecnologia, processos e pessoas para transformar de
 </a>
 </p>
 
----
+## Cases
 
-### 🧭 Gestão de Projetos e Produtos
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="pt/voizy.md"><img src="assets/capas/voizy.png" alt="Voizy" width="100%"></a>
+<h3><a href="pt/voizy.md">Voizy</a></h3>
+<p>Tradução simultânea para eventos no celular. Conduzi o produto do discovery ao lançamento do MVP.</p>
+<p><strong>Estágio:</strong> Em produção</p>
+</td>
+<td width="50%" valign="top">
+<a href="pt/orion-erp-360.md"><img src="assets/capas/orion-erp-360.png" alt="Orion ERP 360" width="100%"></a>
+<h3><a href="pt/orion-erp-360.md">Orion ERP 360</a></h3>
+<p>ERP para micro e pequenas empresas. 16 decisões de produto registradas em 12 dias.</p>
+<p><strong>Estágio:</strong> Protótipo visual, 7 de 15 sessões</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="pt/orion-legal-intelligence.md"><img src="assets/capas/orion-legal-intelligence.png" alt="Orion Legal Intelligence" width="100%"></a>
+<h3><a href="pt/orion-legal-intelligence.md">Orion Legal Intelligence</a></h3>
+<p>IA generativa para advogados, em que nenhuma proposta sai sem revisão humana.</p>
+<p><strong>Estágio:</strong> MVP em desenvolvimento</p>
+</td>
+<td width="50%" valign="top">
+<a href="pt/orion-proposal-intelligence.md"><img src="assets/capas/orion-proposal-intelligence.png" alt="Orion Proposal Intelligence" width="100%"></a>
+<h3><a href="pt/orion-proposal-intelligence.md">Orion Proposal Intelligence</a></h3>
+<p>Propostas em rascunho: a IA redige e o motor de regras calcula o preço.</p>
+<p><strong>Estágio:</strong> Protótipo funcional</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="pt/orion-erp-intelligence.md"><img src="assets/capas/orion-intelligence.png" alt="Orion ERP Intelligence" width="100%"></a>
+<h3><a href="pt/orion-erp-intelligence.md">Orion ERP Intelligence</a></h3>
+<p>Perguntas em linguagem natural sobre os dados do SAP Business One.</p>
+<p><strong>Estágio:</strong> Concepção</p>
+</td>
+<td width="50%" valign="top">
+<a href="pt/orion-tax-intelligence.md"><img src="assets/capas/orion-tax-intelligence.png" alt="Orion Tax Intelligence" width="100%"></a>
+<h3><a href="pt/orion-tax-intelligence.md">Orion Tax Intelligence</a></h3>
+<p>Diagnóstico e simulação da Reforma Tributária a partir da NF-e.</p>
+<p><strong>Estágio:</strong> MVP funcional</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="pt/movvafit.md"><img src="assets/capas/movvafit.png" alt="MOVVAfit" width="100%"></a>
+<h3><a href="pt/movvafit.md">MOVVAfit</a></h3>
+<p>App de treino que nasceu do meu próprio uso na academia.</p>
+<p><strong>Estágio:</strong> MVP em testes</p>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
-<p align="left">
-<img src="https://img.shields.io/badge/Project%20Management-1D3557?style=for-the-badge&logo=target&logoColor=white" alt="Project Management"/>
-<img src="https://img.shields.io/badge/Product%20Management-6D28D9?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Management"/>
-<img src="https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Agile"/>
-<img src="https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum"/>
-<img src="https://img.shields.io/badge/Kanban-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Kanban"/>
-<img src="https://img.shields.io/badge/OKRs-F97316?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="OKRs"/>
-<img src="https://img.shields.io/badge/Lean-2E7D32?style=for-the-badge&logo=leanpub&logoColor=white" alt="Lean"/>
-<img src="https://img.shields.io/badge/Design%20Thinking-E91E63?style=for-the-badge&logo=figma&logoColor=white" alt="Design Thinking"/>
-</p>
+## Como trabalho
 
----
+```mermaid
+flowchart LR
+    A[Entender<br/>o problema]:::azul --> B[Definir escopo<br/>e o que fica fora]:::azul --> C[Prototipar<br/>com IA]:::noite --> D[Validar<br/>e decidir]:::laranja --> E[Registrar<br/>e evoluir]:::azul
+    E --> A
+    classDef azul fill:#004A9D,stroke:#0FB4EE,color:#FFFFFF
+    classDef laranja fill:#EE6A01,stroke:#FFB21A,color:#050B1E
+    classDef noite fill:#0E1C3D,stroke:#0FB4EE,color:#EEF3FA
+```
 
-### 🤖 Inteligência Artificial
+Nos produtos da Orion, **eu concebo, especifico, priorizo, decido e valido**. Ferramentas de IA geram o código e parte da documentação, sob a minha direção.
 
-<p align="left">
-<img src="https://img.shields.io/badge/IA%20Generativa-412991?style=for-the-badge&logo=openai&logoColor=white" alt="IA Generativa"/>
-<img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs"/>
-<img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logo=semanticweb&logoColor=white" alt="RAG"/>
-<img src="https://img.shields.io/badge/Agentes%20de%20IA-0F766E?style=for-the-badge&logo=probot&logoColor=white" alt="Agentes de IA"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering"/>
-<img src="https://img.shields.io/badge/Automação%20Inteligente-2563EB?style=for-the-badge&logo=robotframework&logoColor=white" alt="Automação Inteligente"/>
-<img src="https://img.shields.io/badge/APIs%20de%20IA-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="APIs de IA"/>
-</p>
+Quatro princípios se repetem nos cases:
 
----
+- **A IA não decide sozinha.** No Legal e no Proposal, uma pessoa revisa antes de seguir.
+- **Regras calculam, IA redige.** Preço e saldo vêm de lógica rastreável.
+- **Nem todo produto precisa de IA.** No Tax, um motor de regras é a escolha certa.
+- **O estágio é sempre explícito.** Protótipo é apresentado como protótipo.
 
-### 🛠️ Ferramentas e Plataformas
+## Competências em prática
+
+| Competência | Onde ver |
+|---|---|
+| Product Discovery | [Voizy](pt/voizy.md), [Legal](pt/orion-legal-intelligence.md) |
+| Product Strategy & Roadmap | [ERP 360](pt/orion-erp-360.md), [Tax](pt/orion-tax-intelligence.md) |
+| Product Delivery & User Stories | [Voizy](pt/voizy.md) |
+| Generative AI & Human-in-the-Loop | [Legal](pt/orion-legal-intelligence.md), [Proposal](pt/orion-proposal-intelligence.md) |
+| AI Agents & SAP Business One | [ERP Intelligence](pt/orion-erp-intelligence.md) |
+| MVP Development | [MOVVAfit](pt/movvafit.md), [Tax](pt/orion-tax-intelligence.md) |
+
+## Outros produtos
+
+| | Produto | Estágio |
+|---|---|---|
+| <img src="assets/capas/orion-lead-intelligence.png" alt="Orion Lead Intelligence" width="260"> | **Orion Lead Intelligence**<br>Centraliza, qualifica e prioriza leads B2B com regras parametrizáveis. | MVP funcional |
+| <img src="assets/capas/orion-crm-partner.png" alt="Orion CRM Partner" width="260"> | **Orion CRM Partner**<br>Gestão de parceiros, indicações, pipeline e comissões. | MVP em testes |
+| <img src="assets/capas/orion-logistics.png" alt="Orion Logistics" width="260"> | **Orion Logistics**<br>Gestão de motoristas, veículos, entregas e ocorrências. | MVP em testes |
+| <img src="assets/capas/orion-oficina.png" alt="Orion Oficina" width="260"> | **Orion Oficina**<br>Gestão de funilaria, pintura e mecânica. | Identidade visual definida |
+| <img src="assets/capas/orion-sax-studio.png" alt="Orion Sax Studio" width="260"> | **Orion Sax Studio**<br>Transposição e prática para saxofonistas. Projeto pessoal. | MVP em testes |
+| | **Orion Product Studio**<br>Do contexto de negócio a épicos, histórias, critérios de aceite e previsão de releases. | Concepção |
+| | **Orion Church 360º**<br>Gestão de membros, visitantes, finanças e patrimônio de igrejas. | Concepção |
+
+## Ferramentas e plataformas
 
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="38px"/>
@@ -106,151 +158,4 @@ Atuo conectando estratégia, tecnologia, processos e pessoas para transformar de
 
 ---
 
-### 🚀 Produtos e Aplicações
-
-Soluções digitais desenvolvidas para transformar necessidades de negócio em produtos funcionais, combinando estratégia, gestão de produtos, tecnologia, automação e inteligência artificial.
-
-#### ✅ Apps e Produtos em Produção
-
-<table>
-<tr>
-<td width="100%" align="center" valign="top">
-<br/>
-<a href="https://voizy.app/" target="_blank">
-<img src="./assets/VOIZYAPP.png" alt="Logo Voizy.app" width="190"/>
-</a>
-<h2>Voizy.app</h2>
-<p><strong>🎧 Tradução simultânea sem complicações para eventos</strong></p>
-<p>O <a href="https://voizy.app/" target="_blank"><strong>Voizy.app</strong></a> simplifica a comunicação em conferências, palestras e eventos corporativos por meio de tradução em tempo real, com mais praticidade, acessibilidade e redução de custos.</p>
-<p>A solução elimina a necessidade de cabines, equipamentos caros e estruturas complexas, permitindo que cada participante acompanhe o conteúdo traduzido diretamente em seu próprio dispositivo.</p>
-<p>
-✔️ <strong>Mais economia:</strong> reduz a necessidade de cabines e equipamentos caros<br/>
-✔️ <strong>Alcance global:</strong> disponibiliza o evento em diferentes idiomas<br/>
-✔️ <strong>Mais simplicidade:</strong> sem filas, downloads ou estruturas complexas<br/>
-✔️ <strong>Mais acessibilidade:</strong> o público acompanha tudo pelo próprio dispositivo
-</p>
-<p><strong>Status:</strong> Produto em produção</p>
-<p>
-<a href="https://voizy.app/" target="_blank">
-<img src="https://img.shields.io/badge/Solicite%20uma%20demonstração-voizy.app-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Solicite uma demonstração do Voizy.app"/>
-</a>
-</p>
-<br/>
-</td>
-</tr>
-</table>
-
-<br/>
-
-#### 🧪 Produtos e Apps em Testes
-
-##### 👤 Aplicações B2C
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<br/>
-<img src="./assets/Movva.png" alt="Logo Orion Movva" width="180"/>
-<h3>Orion Movva</h3>
-<p>Aplicativo inteligente para criação de treinos personalizados, acompanhamento da evolução física e gestão da rotina de exercícios.</p>
-<p><strong>Status:</strong> MVP em testes</p>
-<br/>
-</td>
-<td width="50%" align="center" valign="top">
-<br/>
-<img src="./assets/OrionSaxStudio.png" alt="Logo Orion Sax Studio" width="180"/>
-<h3>Orion Sax Studio</h3>
-<p>Aplicativo para transposição de notas, organização de cifras e apoio à execução musical para saxofones e outros instrumentos de sopro.</p>
-<p><strong>Status:</strong> MVP funcional em testes</p>
-<br/>
-</td>
-</tr>
-</table>
-
-<br/>
-
-##### 🏢 Aplicações B2B
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="./assets/OrionCRMPartner.png" alt="Logo Orion CRM Partner" width="170"/>
-<h3>Orion CRM Partner</h3>
-<p>Plataforma para gestão de leads, parceiros, indicações, oportunidades comerciais, pipeline e distribuição de comissões.</p>
-<p><strong>Status:</strong> MVP em testes</p>
-<br/>
-</td>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="./assets/OrionLeads.png" alt="Logo Orion Lead Intelligence" width="170"/>
-<h3>Orion Lead Intelligence™</h3>
-<p>Plataforma de inteligência comercial para análise, enriquecimento e priorização de leads com IA e integração planejada com a Econodata.</p>
-<p><strong>Status:</strong> MVP em testes</p>
-<br/>
-</td>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="./assets/OrionLogistics.png" alt="Logo Orion Logistics" width="170"/>
-<h3>Orion Logistics</h3>
-<p>Plataforma para gestão de operações logísticas, motoristas, veículos, entregas, ocorrências, rastreamento e indicadores de desempenho.</p>
-<p><strong>Status:</strong> MVP em testes</p>
-<br/>
-</td>
-</tr>
-</table>
-
-<br/>
-
-#### 🔍 Produtos e Apps em Discovery
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-<h3>📑 Orion Proposal Intelligence™</h3>
-<p>Solução inteligente para geração de esboços de propostas comerciais a partir das necessidades, características e contexto de cada lead.</p>
-<p><strong>Status:</strong> Discovery</p>
-</td>
-<td width="33%" align="center" valign="top">
-<h3>👨‍⚖️ Orion Legal Intelligence™</h3>
-<p>Plataforma de inteligência artificial para apoiar advogados e escritórios na análise de casos e elaboração de documentos jurídicos.</p>
-<p><strong>Status:</strong> Discovery</p>
-</td>
-<td width="33%" align="center" valign="top">
-<h3>🧠 Orion ERP Intelligence™</h3>
-<p>Camada de inteligência artificial aplicada a ERPs para análise de dados, identificação de oportunidades, geração de alertas e apoio à decisão.</p>
-<p><strong>Status:</strong> Discovery</p>
-</td>
-</tr>
-</table>
-
----
-
-### 🎯 Competências
-
-- Planejamento e gestão de projetos de tecnologia
-- Gestão de escopo, cronograma, riscos e dependências
-- Liderança de squads e equipes multidisciplinares
-- Gestão de produtos e construção de roadmaps
-- Definição e acompanhamento de OKRs e indicadores
-- Discovery, priorização e gestão de backlog
-- Relacionamento com clientes e comunicação executiva
-- Dimensionamento de projetos e elaboração de propostas
-- Aplicação de IA Generativa na gestão de projetos
-- Automação de processos com agentes de IA
-- Modelagem de soluções utilizando LLMs, RAG e APIs
-- Transformação de necessidades não estruturadas em planos executáveis
-
----
-
-### 🚀 Áreas de interesse
-
-```text
-📊 Dados e Analytics
-🤖 Inteligência Artificial Generativa
-🧠 LLMs, RAG e agentes inteligentes
-⚙️ Automação de processos
-📱 Produtos digitais e aplicações Low Code
-☁️ APIs, integrações e soluções em nuvem
-🔭 Computação Quântica
-```
+<sub>Atualizado em dezembro de 2026. As telas usam dados fictícios ou de demonstração. As marcas pertencem aos seus titulares.</sub>
