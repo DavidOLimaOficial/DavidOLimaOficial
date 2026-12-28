@@ -4,7 +4,7 @@
 
 # David Lima
 
-**Product Management · AI Product Builder**
+**Senior Product Manager · AI Product Builder**
 
 I turn business needs into digital products. I define the problem, the scope and the rules, set priorities and validate what gets delivered. I use artificial intelligence in two ways: **inside products**, when it solves something real, and **in the building process**, to move faster from idea to prototype.
 
@@ -33,7 +33,7 @@ I turn business needs into digital products. I define the problem, the scope and
 <td width="50%" valign="top">
 <a href="en/voizy.md"><img src="assets/capas/voizy.png" alt="Voizy" width="100%"></a>
 <h3><a href="en/voizy.md">Voizy</a></h3>
-<p>Simultaneous event translation on the phone. I led the product from discovery to MVP launch.</p>
+<p>Simultaneous event translation on the phone. I led the product from discovery to MVP launch, with a first trial for 600 people.</p>
 <p><strong>Stage:</strong> In production</p>
 </td>
 <td width="50%" valign="top">

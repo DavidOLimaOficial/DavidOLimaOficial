@@ -11,6 +11,8 @@
 | **Estágio** | Em produção |
 | **Segmento** | Eventos multilíngues |
 | **Meu papel** | Gestão de produto, do discovery ao lançamento do MVP |
+| **Período** | Junho a novembro de 2025 |
+| **Primeiro experimento** | Dezembro de 2026, para 600 pessoas |
 | **Site** | [voizy.app](https://voizy.app/) |
 
 ## O problema
@@ -24,6 +26,10 @@ Traduzir um evento ao vivo costuma exigir cabines, receptores e uma operação c
 3. **User stories:** transformei as necessidades em histórias de usuário.
 4. **Validação:** validei as entregas.
 5. **Lançamento:** conduzi o lançamento e a entrega do MVP.
+
+## Primeiro experimento
+
+Em dezembro de 2026, fizemos o primeiro experimento do Voizy, **para 600 pessoas**.
 
 ## O produto hoje
 

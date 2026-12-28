@@ -4,7 +4,7 @@
 
 # David Lima
 
-**Product Management · AI Product Builder**
+**Senior Product Manager · AI Product Builder**
 
 Transformo necessidades de negócio em produtos digitais. Defino o problema, o escopo e as regras, decido prioridades e valido o que é entregue. Uso inteligência artificial em duas frentes: **dentro dos produtos**, quando ela resolve algo de verdade, e **no processo de construção**, para ir da ideia ao protótipo com mais velocidade.
 
@@ -33,7 +33,7 @@ Transformo necessidades de negócio em produtos digitais. Defino o problema, o e
 <td width="50%" valign="top">
 <a href="pt/voizy.md"><img src="assets/capas/voizy.png" alt="Voizy" width="100%"></a>
 <h3><a href="pt/voizy.md">Voizy</a></h3>
-<p>Tradução simultânea para eventos no celular. Conduzi o produto do discovery ao lançamento do MVP.</p>
+<p>Tradução simultânea para eventos no celular. Conduzi o produto do discovery ao lançamento do MVP, com primeiro experimento para 600 pessoas.</p>
 <p><strong>Estágio:</strong> Em produção</p>
 </td>
 <td width="50%" valign="top">

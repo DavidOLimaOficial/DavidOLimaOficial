@@ -11,6 +11,8 @@
 | **Stage** | In production |
 | **Segment** | Multilingual events |
 | **My role** | Product management, from discovery to MVP launch |
+| **Period** | June to November 2025 |
+| **First trial** | December 2026, for 600 people |
 | **Website** | [voizy.app](https://voizy.app/) |
 
 ## The problem
@@ -24,6 +26,10 @@ Live event translation usually means booths, receivers and an expensive operatio
 3. **User stories:** I turned needs into user stories.
 4. **Validation:** I validated the deliverables.
 5. **Launch:** I led the launch and delivery of the MVP.
+
+## First trial
+
+In December 2026, we ran the first Voizy trial, **for 600 people**.
 
 ## The product today
 
