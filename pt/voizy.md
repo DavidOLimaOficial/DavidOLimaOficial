@@ -12,7 +12,7 @@
 | **Segmento** | Eventos multilíngues |
 | **Meu papel** | Gestão de produto, do discovery ao lançamento do MVP |
 | **Período** | Junho a novembro de 2025 |
-| **Primeiro experimento** | Dezembro de 2026, para 600 pessoas |
+| **Primeiro experimento** | Dezembro de 2025, para 600 pessoas |
 | **Site** | [voizy.app](https://voizy.app/) |
 
 ## O problema
@@ -29,7 +29,7 @@ Traduzir um evento ao vivo costuma exigir cabines, receptores e uma operação c
 
 ## Primeiro experimento
 
-Em dezembro de 2026, fizemos o primeiro experimento do Voizy, **para 600 pessoas**.
+Em dezembro de 2025, fizemos o primeiro experimento do Voizy, **para 600 pessoas**.
 
 ## O produto hoje
 

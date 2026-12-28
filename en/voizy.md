@@ -12,7 +12,7 @@
 | **Segment** | Multilingual events |
 | **My role** | Product management, from discovery to MVP launch |
 | **Period** | June to November 2025 |
-| **First trial** | December 2026, for 600 people |
+| **First trial** | December 2025, for 600 people |
 | **Website** | [voizy.app](https://voizy.app/) |
 
 ## The problem
@@ -29,7 +29,7 @@ Live event translation usually means booths, receivers and an expensive operatio
 
 ## First trial
 
-In December 2026, we ran the first Voizy trial, **for 600 people**.
+In December 2025, we ran the first Voizy trial, **for 600 people**.
 
 ## The product today
 
